@@ -3,6 +3,198 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
+    <loc>https://newshubnow.in/article/2027-could-be-the-year-america-falls-apart-my4r6xgm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:29:07.174Z</news:publication_date>
+      <news:title><![CDATA[2027 could be the year America falls apart]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-my4r6vk6</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:29:04.710Z</news:publication_date>
+      <news:title><![CDATA[Russia hits Kyiv with missiles after Christmas truce ends, killing 1]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/if-ai-is-so-good-why-is-no-one-using-it-eduardo-porter-my4gh4lv</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:29:07.219Z</news:publication_date>
+      <news:title><![CDATA[If AI is so good, why is no one using it? | Eduardo Porter]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/russia-attacks-kyiv-after-christmas-ceasefire-one-person-killed-my4gh2d9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:29:04.317Z</news:publication_date>
+      <news:title><![CDATA[Russia attacks Kyiv after Christmas ceasefire, one person killed]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/western-public-opinion-towards-ai-defined-by-distrust-survey-finds-my47wlel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:29:12.285Z</news:publication_date>
+      <news:title><![CDATA[Western public opinion towards AI defined by distrust, survey finds]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/missile-strikes-reported-in-kyiv-moments-after-christmas-ceasefire-ends-my47wj7m</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:29:09.442Z</news:publication_date>
+      <news:title><![CDATA[Missile strikes reported in Kyiv moments after Christmas ceasefire ends]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/we-will-meet-someday-shikhar-dhawan-pens-emotional-birthday-message-for-son-zoravar-my4vh689</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:27:52.000Z</news:publication_date>
+      <news:title><![CDATA[We will meet someday: Shikhar Dhawan pens emotional birthday message for son Zoravar]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/bjp-mla-hirabhai-solanki-showered-with-cash-at-gujarat-event-my4vh7tb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:26:55.000Z</news:publication_date>
+      <news:title><![CDATA[BJP MLA Hirabhai Solanki showered with cash at Gujarat event]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/india-mens-hockey-in-2026-continental-high-world-cup-low-become-major-highlights-my4mwj74</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:28:42.000Z</news:publication_date>
+      <news:title><![CDATA[India Men's Hockey In 2026: Continental High, World Cup Low Become Major Highlights]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/india-mens-hockey-in-2026-continental-high-world-cup-low-become-major-highlights-my4mwk54</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:28:42.000Z</news:publication_date>
+      <news:title><![CDATA[India Men's Hockey In 2026: Continental High, World Cup Low Become Major Highlights]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/2026-was-the-year-ai-pace-quitting-became-a-thing-my3om6aa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T00:29:13.426Z</news:publication_date>
+      <news:title><![CDATA[2026 was the year AI pace-quitting became a thing]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/pope-leo-in-christmas-day-message-urges-world-to-wake-up-for-human-dignity-amid-wars-rise-in-ai-my3om483</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T00:29:10.755Z</news:publication_date>
+      <news:title><![CDATA[Pope Leo, in Christmas Day message, urges world to "wake up" for human dignity amid wars, rise in AI]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/-2026-409--my4ebxj4</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T00:25:04.000Z</news:publication_date>
+      <news:title><![CDATA[वैश्विक सुस्ती पर फेरे भारी:2026 में भारतीयों ने शादी पर औसतन 40.9 लाख खर्चे; घरेलू डेस्टिनेशन पर जोर]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/govt-policy-push-by-indias-drone-makers-cant-break-chokehold-of-chinese-components-my4ebw1k</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T00:20:19.000Z</news:publication_date>
+      <news:title><![CDATA[Govt policy, push by India's drone makers can't break chokehold of Chinese components]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/ex-nri-redditor-questions-why-indias-quality-of-life-is-so-poor-imagine-spending-rs-6-crore-on-a-flat-in-bengaluru-and-having-to-keep-your-windows-closed-because-of-sewage-smell-my45r93n</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T19:57:00.000Z</news:publication_date>
+      <news:title><![CDATA[Ex-NRI Redditor questions why India's quality of life is so poor: Imagine spending Rs 6 crore on a flat in Bengaluru and having to keep your windows closed because of sewage smell]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://newshubnow.in/article/ex-nri-redditor-questions-why-indias-quality-of-life-is-so-poor-imagine-spending-rs-6-crore-on-a-flat-in-bengaluru-and-having-to-keep-your-windows-closed-because-of-sewage-smell-my45ra2v</loc>
+    <news:news>
+      <news:publication>
+        <news:name>NewsHubNow</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T19:57:00.000Z</news:publication_date>
+      <news:title><![CDATA[Ex-NRI Redditor questions why India's quality of life is so poor: Imagine spending Rs 6 crore on a flat in Bengaluru and having to keep your windows closed because of sewage smell]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://newshubnow.in/article/pope-leo-laments-darkness-of-wars-and-warns-of-ai-risks-in-christmas-message-my3c1u2z</loc>
     <news:news>
       <news:publication>
@@ -27,218 +219,26 @@
   </url>
 
   <url>
-    <loc>https://newshubnow.in/article/pentagon-releases-new-ai-based-cybersecurity-plan-to-fight-threats-morning-in-america-my31c1ns</loc>
+    <loc>https://newshubnow.in/article/trump-posts-christmas-message-focused-on-crime-immigration-and-the-midterm-elections-nbc-news-my4vh5hl</loc>
     <news:news>
       <news:publication>
         <news:name>NewsHubNow</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T13:37:29.704Z</news:publication_date>
-      <news:title><![CDATA[Pentagon releases new AI-based cybersecurity plan to fight threats | Morning in America]]></news:title>
+      <news:publication_date>2026-12-25T18:31:56.000Z</news:publication_date>
+      <news:title><![CDATA[Trump posts Christmas message focused on crime, immigration and the midterm elections - NBC News]]></news:title>
     </news:news>
   </url>
 
   <url>
-    <loc>https://newshubnow.in/article/pope-leos-christmas-message-wake-up-call-needed-on-ai-my31bzok</loc>
+    <loc>https://newshubnow.in/article/andhra-aims-to-emerge-as-hub-for-rocket-manufacturing-testing-launches-cm-naidu-my3x6m63</loc>
     <news:news>
       <news:publication>
         <news:name>NewsHubNow</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T13:37:27.140Z</news:publication_date>
-      <news:title><![CDATA[Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/meet-the-artificial-intelligence-ai-stock-that-could-double-in-2027-according-to-wall-street-my2srda6</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T09:37:28.062Z</news:publication_date>
-      <news:title><![CDATA[Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/china-uses-spies-front-companies-and-smugglers-in-its-hunt-for-taiwans-chips-my2srbbn</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T09:37:25.523Z</news:publication_date>
-      <news:title><![CDATA[China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/king-vs-avengers-doomsday-srks-rs-99-cr-global-haul-trails-mcus-day-1-india-box-office-my3gc36y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:36:33.000Z</news:publication_date>
-      <news:title><![CDATA[King vs Avengers Doomsday: SRK’s Rs 99 cr global haul trails MCU’s Day 1 India box office]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/may-your-home-be-full-and-your-heart-happy-sachin-tendulkar-virat-kohli-lead-christmas-wishes-with-heartwarming-messages-my3gc4vy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:28:28.000Z</news:publication_date>
-      <news:title><![CDATA['May your home be full and your heart happy': Sachin Tendulkar, Virat Kohli lead Christmas wishes with heartwarming messages]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/bank-holidays-banks-to-remain-closed-across-india-today-check-full-list-of-rbi-holidays-in-2027-my37rg3j</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T04:36:29.000Z</news:publication_date>
-      <news:title><![CDATA[Bank holidays: Banks to remain closed across India today, check full list of RBI holidays in 2027]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/--my37ri2n</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T04:30:10.000Z</news:publication_date>
-      <news:title><![CDATA[नवभारत विशेष: डिजिटल भारत में भी नकदी से लगाव कायम, आज भी कैश की महत्वपूर्ण भूमिका]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test-my29h4fo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:37:37.332Z</news:publication_date>
-      <news:title><![CDATA[A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/all-is-calm-in-nazareth-this-christmas-among-the-seasons-bright-lights-and-fiery-streets-my29h27y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:37:34.462Z</news:publication_date>
-      <news:title><![CDATA[All is calm in Nazareth this Christmas, among the season’s bright lights and fiery streets]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/--my2z6t6k</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:36:33.000Z</news:publication_date>
-      <news:title><![CDATA[बँक ऑफ महाराष्ट्रनंतर बँक ऑफ इंडिया लक्ष्य, डिजिटल सेवा ठप्प, सायबर हल्ल्याच्या शक्यतेने खळबळ]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/why-do-indians-drink-water-without-touching-the-bottle-to-their-lips-persian-womans-video-on-indian-water-drinking-habit-goes-viral-my2z6um8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:25:00.000Z</news:publication_date>
-      <news:title><![CDATA[‘Why do Indians drink water without touching the bottle to their lips?’ Persian woman’s video on Indian water-drinking habit goes viral]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/why-petrol-pumps-must-disclose-ethanol-blend-and-pricing-my2qm5to</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T20:36:29.000Z</news:publication_date>
-      <news:title><![CDATA[Why petrol pumps must disclose ethanol blend and pricing]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/astronauts-conduct-christmas-eve-spacewalk-to-repair-iss-the-washington-post-my3gc2uz</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T20:25:34.000Z</news:publication_date>
-      <news:title><![CDATA[Astronauts conduct Christmas Eve spacewalk to repair ISS - The Washington Post]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/us-hikes-amount-for-investor-linked-green-cards-125m-required-for-non-priority-sector-my2qm780</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T20:19:00.000Z</news:publication_date>
-      <news:title><![CDATA[US hikes amount for investor-linked green cards: $1.25m required for non-priority sector]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns-my1wsded</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:42:27.157Z</news:publication_date>
-      <news:title><![CDATA[Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/ukraine-and-russia-accuse-each-other-of-violating-us-brokered-christmas-ceasefire-my1wsb15</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:42:24.089Z</news:publication_date>
-      <news:title><![CDATA[Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://newshubnow.in/article/jake-paul-vs-cedric-doumbe-live-results-round-by-round-updates-ring-walks-for-todays-holiday-fight-yahoo-sports-my37rfc8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>NewsHubNow</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T16:36:18.000Z</news:publication_date>
-      <news:title><![CDATA[Jake Paul vs. Cedric Doumbe live results, round-by-round updates, ring walks for today's holiday fight - Yahoo Sports]]></news:title>
+      <news:publication_date>2026-12-25T16:28:28.000Z</news:publication_date>
+      <news:title><![CDATA[Andhra Aims To Emerge As Hub For Rocket Manufacturing, Testing, Launches: CM Naidu]]></news:title>
     </news:news>
   </url>
 </urlset>
